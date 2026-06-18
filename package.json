@@ -1,0 +1,37 @@
+{
+  "name": "whatsapp-lead-capture-demo",
+  "version": "1.0.0",
+  "description": "WhatsApp lead capture demo using Twilio WhatsApp, OpenAI, webhook handling, lead qualification, and CRM-style handoff.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "twilio",
+    "openai",
+    "lead-capture",
+    "webhooks",
+    "ai-agent",
+    "typescript"
+  ],
+  "author": "Tye Fredrickson",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.77.0",
+    "twilio": "^5.4.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/body-parser": "^1.19.5",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
